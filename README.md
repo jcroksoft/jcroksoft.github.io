@@ -23,6 +23,7 @@ TwoTap(투탭) 공식 웹사이트. GitHub Pages로 `https://jcroksoft.github.io
 ├── deepminer/          딥 마이너: 광산 땅파기 소개 · 개인정보처리방침
 ├── luckchess/          운빨 체스 3D 소개 · 개인정보처리방침
 ├── arrowrest/          애로우 레스트 3D 소개 · 개인정보처리방침
+├── plushsniper/        솜뭉치 스나이퍼 소개 · 개인정보처리방침
 └── dice1296/           주사위 1296 소개 (토스 앱인토스 전용)
 ```
 
@@ -38,6 +39,7 @@ TwoTap(투탭) 공식 웹사이트. GitHub Pages로 `https://jcroksoft.github.io
 | ListenQ 개인정보처리방침 | `https://jcroksoft.github.io/lq/privacy.html` |
 | 딥 마이너 개인정보처리방침 | `https://jcroksoft.github.io/deepminer/privacy.html` |
 | 운빨 체스 개인정보처리방침 | `https://jcroksoft.github.io/luckchess/privacy.html` |
+| 솜뭉치 스나이퍼 개인정보처리방침 | `https://jcroksoft.github.io/plushsniper/privacy.html` |
 | 공유 OG 이미지 (토스 앱이 사용) | `https://jcroksoft.github.io/assets/og/{dice1296,luckchess,deepminer,arrowrest}.jpg` |
 
 ## 로컬 미리보기
